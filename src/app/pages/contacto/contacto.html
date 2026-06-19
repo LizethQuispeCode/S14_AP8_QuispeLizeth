@@ -1,0 +1,56 @@
+<div class="page-header">
+  <span class="badge">Contacto</span>
+  <h2>Ponte en <span class="gradient-text">Contacto</span></h2>
+  <p class="subtitle">¿Tienes alguna duda o propuesta? Escríbenos y te responderemos lo antes posible.</p>
+</div>
+
+<div class="contact-wrapper">
+  <!-- Contact Form -->
+  <div class="contact-card contact-form-container">
+    <h3>Envíanos un mensaje</h3>
+    <form (submit)="$event.preventDefault()" class="contact-form">
+      <div class="form-group">
+        <label for="name">Nombre Completo</label>
+        <input type="text" id="name" placeholder="Tu nombre..." required>
+      </div>
+      <div class="form-group">
+        <label for="email">Correo Electrónico</label>
+        <input type="email" id="email" placeholder="tu@correo.com" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Mensaje</label>
+        <textarea id="message" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+    </form>
+  </div>
+
+  <!-- Contact Info -->
+  <div class="contact-info-container">
+    <!-- Email Card -->
+    <div class="contact-card info-card">
+      <div class="info-icon">✉️</div>
+      <div class="info-details">
+        <h4>Correo Electrónico</h4>
+        <a href="mailto:lizeth.quipe@vallegrande.edu.pe" class="info-link">lizeth.quipe@vallegrande.edu.pe</a>
+      </div>
+    </div>
+
+    <!-- Phone Card -->
+    <div class="contact-card info-card">
+      <div class="info-icon">📞</div>
+      <div class="info-details">
+        <h4>Teléfono de Contacto</h4>
+        <a href="tel:964247312" class="info-link">+51 964 247 312</a>
+      </div>
+    </div>
+
+    <!-- Additional Info Card -->
+    <div class="contact-card info-card banner-card">
+      <div class="banner-content">
+        <h4>📍 Ubicación</h4>
+        <p>Valle Grande, Cañete, Lima, Perú</p>
+      </div>
+    </div>
+  </div>
+</div>

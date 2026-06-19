@@ -1,0 +1,17 @@
+<div class="app-container">
+  <header class="app-header">
+    <div class="logo">
+      <h1>MusicApp</h1>
+    </div>
+    <nav class="app-nav">
+      <a routerLink="/inicio" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Inicio</a>
+      <a routerLink="/artistas" routerLinkActive="active">Artistas</a>
+      <a routerLink="/albumes" routerLinkActive="active">Álbumes</a>
+      <a routerLink="/contacto" routerLinkActive="active">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <router-outlet></router-outlet>
+  </main>
+</div>

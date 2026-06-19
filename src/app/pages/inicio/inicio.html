@@ -1,0 +1,31 @@
+<div class="top-bar">
+  <button class="logout-btn" (click)="logout()">Cerrar Sesión</button>
+</div>
+
+<div class="welcome-container">
+
+  <div class="welcome-text">
+
+    <span class="badge">Novedades</span>
+
+    <h2>Bienvenido a <span class="gradient-text">MusicApp</span></h2>
+
+    <p class="subtitle">
+      Tu aplicación favorita dedicada al apasionante mundo de la música.
+      Aquí podrás explorar artistas legendarios, descubrir álbumes destacados y conectar con tus ritmos favoritos.
+    </p>
+
+    <div class="action-buttons">
+      <a routerLink="/artistas" class="btn btn-primary">Explorar Artistas</a>
+      <a routerLink="/albumes" class="btn btn-secondary">Ver Álbumes</a>
+    </div>
+
+  </div>
+
+  <div class="welcome-image-wrapper">
+    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80"
+      alt="Music Banner" class="welcome-img">
+    <div class="glow-bg"></div>
+  </div>
+
+</div>

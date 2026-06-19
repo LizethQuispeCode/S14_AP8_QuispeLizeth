@@ -1,0 +1,31 @@
+<div class="login-container">
+
+  <h2>Iniciar Sesión</h2>
+
+  <form [formGroup]="loginForm" (ngSubmit)="login()">
+
+    <input type="email" placeholder="Correo" formControlName="email">
+
+    <small *ngIf="loginForm.get('email')?.touched && loginForm.get('email')?.invalid">
+      <span *ngIf="loginForm.get('email')?.errors?.['required']">Correo obligatorio</span>
+      <span *ngIf="loginForm.get('email')?.errors?.['email']">Correo inválido</span>
+    </small>
+
+    <input type="password" placeholder="Contraseña" formControlName="password">
+
+    <small *ngIf="loginForm.get('password')?.touched && loginForm.get('password')?.invalid">
+      <span *ngIf="loginForm.get('password')?.errors?.['required']">Contraseña obligatoria</span>
+      <span *ngIf="loginForm.get('password')?.errors?.['minlength']">
+        Mínimo 6 caracteres
+      </span>
+    </small>
+
+    <button type="submit" [disabled]="loginForm.invalid">
+      Iniciar Sesión
+    </button>
+
+    <p class="error">{{ errorMsg }}</p>
+
+  </form>
+
+</div>
